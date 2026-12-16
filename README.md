@@ -52,9 +52,3 @@ Sends via [Resend](https://resend.com) (free tier). Set these in Vercel → Sett
 Without a key, enquiries are printed to the terminal, which is fine for local testing.
 A hidden honeypot field and a minimum fill time block basic bots either way.
 
-## SEO (automatic)
-
-- `/sitemap.xml` and `/robots.txt` are generated from the data files.
-- Each page has its own title, description, canonical URL and social share image (project cover).
-- Structured data: Organisation/ProfessionalService (Sydney), Person (Declan), VideoObject (videos with an `uploadDate`), FAQPage, breadcrumbs.
-- Old Squarespace URLs (`/projects`, `/chaortic`, `/pont-3-/-sydney-marathon`…) redirect permanently to the new ones. See `next.config.ts`.
