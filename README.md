@@ -41,14 +41,4 @@ Don't rename a slug after launch. If you have to, add a redirect in `next.config
 
 Black logo on a white or transparent background → `public/images/logos/name.png` → add one line in `src/data/logos.ts`.
 
-## Contact form
-
-Sends via [Resend](https://resend.com) (free tier). Set these in Vercel → Settings → Environment Variables:
-
-- `RESEND_API_KEY`
-- `CONTACT_FROM_EMAIL`, e.g. `Attuned Films <website@attunedfilms.com.au>` (verify the domain in Resend first)
-- Optional spam check: `NEXT_PUBLIC_TURNSTILE_SITE_KEY` + `TURNSTILE_SECRET_KEY` (Cloudflare Turnstile, free)
-
-Without a key, enquiries are printed to the terminal, which is fine for local testing.
-A hidden honeypot field and a minimum fill time block basic bots either way.
 
